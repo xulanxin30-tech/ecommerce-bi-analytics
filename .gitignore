@@ -1,0 +1,15 @@
+# Python / Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / 编辑器
+.vscode/
+.idea/
+*.swp
+
+# OS / 系统
+.DS_Store
+Thumbs.db

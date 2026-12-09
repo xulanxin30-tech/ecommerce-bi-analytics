@@ -1,46 +1,55 @@
-# 电商经营数据分析与商业智能可视化项目
-# E-commerce Business Analytics & BI Visualization
+# 香港电商经营数据分析与商业智能（BI）系统
+# HK E-commerce Business Analytics & BI System
 
-> 计算机科学 × 商务分析 综合实践项目 / A Computer Science × Business Analytics project
+> 多币种业财一体 · 报关—订单—物流—收付款四流比对 · BI 驾驶舱
+> Multi-currency biz-finance integration · Four-flow reconciliation · BI cockpit
 
-本项目面向电商经营场景，从数据清洗、SQL 分析到 Power BI 可视化，构建一套可演示的经营分析体系，并输出可交互的 HTML 数据看板。
+本项目以香港为经营主体，把**报关—订单—物流—收付款**四流用比对引擎串联起来，通过 BI 驾驶舱呈现
+**真实利润与资金风险**。覆盖多平台订单接入、多币种结算、应收应付、利润穿透、四流对账与资金头寸，
+而非普通进销存工具。
 
-This project builds an end-to-end, demonstrable business analytics workflow for an e-commerce operation, covering data cleaning, SQL analysis, Power BI visualization, and an interactive HTML dashboard.
+This project builds an end-to-end business analytics system for a Hong Kong e-commerce
+operation: it connects **customs declaration — order — logistics — payment** via a
+reconciliation engine, and surfaces **true profit and fund risk** through a BI cockpit.
+It covers multi-platform order ingestion, multi-currency settlement, AR/AP,
+profit penetration, four-flow reconciliation and fund position — not a plain inventory tool.
 
 ## 项目内容 / Project Highlights
 
-- **Python & Pandas**：对销售、订单及客户数据进行清洗、整合与探索性分析。
-  - Clean, integrate, and explore sales, order, and customer data with Python and Pandas.
-- **SQL**：完成多表关联、销售趋势、客户分层及产品表现分析。
-  - Perform multi-table joins, sales trends, customer segmentation, and product performance analysis with SQL.
-- **Power BI**：搭建经营分析 Dashboard，追踪销售额、订单量、客单价、毛利率等核心指标。
-  - Build a management dashboard in Power BI tracking revenue, order volume, average order value, and gross margin.
-- **业务洞察**：从产品、客户及时间维度识别经营表现差异，形成数据分析报告与业务优化建议。
-  - Identify performance gaps across product, customer, and time dimensions, and deliver an analytics report with optimization recommendations.
+- **Python & Pandas**：对多币种销售、订单、渠道及客户数据进行清洗、整合与探索性分析，演示利润穿透与四流对账。
+  - Clean, integrate and explore multi-currency sales, order, channel and customer data with Python and Pandas.
+- **SQL**：完成多币种折算、月度 GMV、渠道表现、利润穿透、RFM 分层、四流比对与应收应付账龄分析。
+  - Perform FX normalization, monthly GMV, channel performance, profit penetration, RFM segmentation, four-flow reconciliation and AR/AP aging in SQL.
+- **Power BI**：搭建多币种业财一体 Dashboard，追踪 GMV、真实毛利、ACoS、转化率等核心指标。
+  - Build a multi-currency, biz-finance integrated dashboard tracking GMV, real margin, ACoS, conversion and more.
+- **交互式驾驶舱**：零依赖 HTML 看板，支持币种切换、渠道筛选、利润穿透、四流对账预警与资金头寸。
+  - A zero-dependency HTML cockpit with currency switching, channel filtering, profit penetration, four-flow alerts and fund position.
 
 ## 技术栈 / Tech Stack
 
 | 能力 / Capability | 工具 / Tools |
 | --- | --- |
 | 数据清洗与 EDA / Data cleaning & EDA | Python, Pandas, NumPy |
-| 关系型分析 / Relational analytics | SQL (PostgreSQL / MySQL compatible) |
+| 关系型分析 / Relational analytics | SQL（PostgreSQL / MySQL 兼容） |
 | 商业智能可视化 / BI visualization | Power BI |
-| 交互式演示 / Interactive demo | HTML5, CSS3, JavaScript (no external dependencies) |
+| 交互式演示 / Interactive demo | HTML5, CSS3, JavaScript（零外部依赖） |
 
 ## 目录结构 / Directory Structure
 
 ```
 .
-├── README.md            # 项目说明（中英双语）/ Project README (Bilingual)
-├── index.html           # GitHub Pages 在线演示入口 / GitHub Pages live demo entry
-├── dashboard.html       # 可交互 HTML 数据看板 / Interactive HTML dashboard
-├── data/                # 示例数据与数据字典 / Sample data & data dictionary
+├── README.md                 # 项目说明（中英双语）/ Project README (Bilingual)
+├── index.html                # 项目入口页 / Project landing page
+├── dashboard.html            # 可交互 BI 驾驶舱 / Interactive BI cockpit
+├── data/
+│   └── data-dictionary.md    # 数据字典（多币种/渠道/对账）/ Data dictionary
 ├── src/
-│   └── analysis.py      # Python + Pandas 分析示例 / Python + Pandas analysis
+│   └── analysis.py           # Python + Pandas 分析示例 / Python + Pandas analysis
 ├── sql/
-│   └── queries.sql      # SQL 分析查询 / SQL analytics queries
+│   └── queries.sql           # SQL 分析查询 / SQL analytics queries
 └── docs/
-    └── powerbi.md       # Power BI 建模与看板说明 / Power BI modeling guide
+    ├── powerbi.md            # Power BI 建模与看板说明 / Power BI modeling guide
+    └── blueprint-mapping.md  # 蓝图对齐与分期建设说明 / Blueprint alignment
 ```
 
 ## 快速开始 / Quick Start
@@ -53,16 +62,16 @@ GitHub Pages is enabled — no local deployment needed. Open the live demo in yo
 
 **https://xulanxin30-tech.github.io/ecommerce-bi-analytics/**
 
-### 本地预览 HTML 看板 / Preview the HTML dashboard
+### 本地预览驾驶舱 / Preview the BI cockpit
 
-也可以直接在浏览器中打开 [dashboard.html](./dashboard.html) 或 [index.html](./index.html) 进行本地演示。
+直接在浏览器中打开 [dashboard.html](./dashboard.html) 或从 [index.html](./index.html) 进入。
 
-You can also open [dashboard.html](./dashboard.html) or [index.html](./index.html) directly in a browser for local demo.
+Open [dashboard.html](./dashboard.html) directly, or enter from [index.html](./index.html).
 
 ### 运行 Python 分析 / Run the Python analysis
 
 ```bash
-python -m pip install pandas
+python -m pip install pandas numpy
 python src/analysis.py
 ```
 
@@ -74,19 +83,24 @@ Load `sql/queries.sql` into your database environment (PostgreSQL / MySQL, etc.)
 
 ## 核心指标 / Key Metrics
 
-- 销售额 / Revenue
+- GMV 成交总额 / Gross Merchandise Value
 - 订单量 / Order Volume
 - 客单价 / Average Order Value (AOV)
-- 毛利率 / Gross Margin
+- 真实毛利率（利润穿透）/ Real Gross Margin (Profit Penetration)
+- 转化率 / Conversion Rate
+- 广告 ACoS / ROI / Ad Cost of Sales / Return on Ad Spend
+- 退货率 / Return Rate
 
-## 业务与计算机交叉点 / Business × Computing Focus
-
-本项目强调“数据技术”与“商业决策”的双向结合：
-This project emphasizes the two-way connection between data technology and business decision-making:
+## 业务与技术交叉点 / Business × Computing Focus
 
 - 用工程化方法保证数据质量与分析可复现 / Engineering rigor for data quality and reproducibility
 - 用指标体系把技术结果转化为经营语言 / Translating technical results into business metrics
 - 用可视化与交互降低业务沟通成本 / Reducing business communication cost through visualization
+
+## 蓝图对齐 / Blueprint Alignment
+
+本项目按《香港电商 BI 系统蓝图》V1.0 优化，功能覆盖与分期建设映射详见
+[docs/blueprint-mapping.md](./docs/blueprint-mapping.md)。
 
 ## 许可 / License
 

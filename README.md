@@ -32,6 +32,7 @@ This project builds an end-to-end, demonstrable business analytics workflow for 
 ```
 .
 ├── README.md            # 项目说明（中英双语）/ Project README (Bilingual)
+├── index.html           # GitHub Pages 在线演示入口 / GitHub Pages live demo entry
 ├── dashboard.html       # 可交互 HTML 数据看板 / Interactive HTML dashboard
 ├── data/                # 示例数据与数据字典 / Sample data & data dictionary
 ├── src/
@@ -44,11 +45,19 @@ This project builds an end-to-end, demonstrable business analytics workflow for 
 
 ## 快速开始 / Quick Start
 
+### 在线演示 / Live Demo
+
+GitHub Pages 已启用，无需本地部署，直接在浏览器访问：
+
+GitHub Pages is enabled — no local deployment needed. Open the live demo in your browser:
+
+**https://xulanxin30-tech.github.io/ecommerce-bi-analytics/**
+
 ### 本地预览 HTML 看板 / Preview the HTML dashboard
 
-直接在浏览器中打开 [dashboard.html](./dashboard.html) 即可演示。
+也可以直接在浏览器中打开 [dashboard.html](./dashboard.html) 或 [index.html](./index.html) 进行本地演示。
 
-Open [dashboard.html](./dashboard.html) directly in a browser to demo the dashboard.
+You can also open [dashboard.html](./dashboard.html) or [index.html](./index.html) directly in a browser for local demo.
 
 ### 运行 Python 分析 / Run the Python analysis
 
